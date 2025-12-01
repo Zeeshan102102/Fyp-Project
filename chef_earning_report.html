@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Title -->
+	<title>Ghar Ka Khana</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicon icon -->
+	<link rel="icon" type="image/png" href="#">
+
+	<!-- Stylesheet -->
+	<link href="assets/vendor/animate/animatecleaned.css" rel="stylesheet">
+	<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"> <!--this is imp for coursel effect-->
+
+	<link rel="stylesheet" href="assets/vendor/xmenu/css/xmenu.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Lobster&amp;family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&amp;family=Poppins:ital,wght@0,100;0,200;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+		rel="stylesheet">
+
+</head>
+
+<body id="bg">
+	<div id="loading-area" class="loading-page-3">
+		<img src="assets/images/loading.gif" alt="">
+	</div>
+	<div class="page-wraper">
+
+		<!-- Header -->
+		<header class="site-header style-1 sticky-header">
+
+			<!-- Main Header -->
+			<div class="main-bar-wraper ">
+				<div class="main-bar clearfix">
+					<div class="container inner-bar clearfix">
+
+						<!-- Website Logo -->
+						<div class="logo-header mostion">
+							<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+						</div>
+
+						<!-- Nav Toggle Button -->
+						<button class="xmenu-toggler navicon" type="button" data-target="#xMenuNav">
+							<span></span>
+							<span></span>
+							<span></span>
+						</button>
+
+						<!-- Main Nav -->
+						<div class="menu-close fade-overlay"></div>
+						<div class="header-nav xmenu xmenu-end mo-left" id="xMenuNav">
+							<div class="logo-header">
+								<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+							</div>
+							<ul class="nav navbar-nav">
+								<li>
+									<a href="chef_addmenu.html">
+										<span>Add menu</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_ordermanage.html">
+										<span>Manage Orders</span>
+									</a>
+								</li>
+								<li> <!--class="sub-menu-down"-->
+									<a href="chef_rating&feedback.html">
+										<span>Rating</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_earning_report.html">
+										<span>Earning</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_myprofile.html">
+										<span>Profile</span>
+									</a>
+								</li>
+								<li><a href="customer_contactus.html">Contact Us</a></li>
+							</ul>
+                            
+							<div class="dz-social-icon">
+								<ul>
+									<li><a class="fab fa-facebook-f" target="_blank"
+											href="https://www.facebook.com"></a></li>
+									<li><a class="fa-brands fa-x-twitter" target="_blank"
+											href="https://twitter.com"></a></li>
+									<li><a class="fab fa-linkedin-in" target="_blank"
+											href="https://www.linkedin.com"></a></li>
+									<li><a class="fab fa-instagram" target="_blank"
+											href="https://www.instagram.com"></a></li>
+								</ul>
+							</div>
+						</div>
+
+					<!-- EXTRA NAV -->
+						<div class="extra-nav">
+							<div class="extra-cell">
+							<ul>
+                              <li> 
+	                             <button type="button" class="btn btn-white btn-square btn-shadow cart-btn"> <i class="fas fa-right-from-bracket"></i> </button> </li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Main Header End -->
+		</header>
+
+    <!-- Page Content -->
+    <div class="page-content bg-white">
+
+        <!-- Banner -->
+        <div class="dz-bnr-inr style-1 text-center bg-parallax" 
+             style="background-image:url('assets/images/banner/bnr1.jpg'); background-size:cover; background-position:center;">
+            <div class="container">
+                <div class="dz-bnr-inr-entry">
+                    <h1 class="text-white">Track Earning</h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+	<!-- Filters -->
+<!-- Main Content -->
+<div class="container my-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+    
+    <!-- Bootstrap Dropdown Filter -->
+    <div class="dropdown">
+        <button class="btn btn-primary dropdown-toggle" type="button" id="filterDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            All
+        </button>
+       <ul class="dropdown-menu" aria-labelledby="filterDropdown">
+    <li><a class="dropdown-item active" href="#" data-value="all">All</a></li>
+    <li><a class="dropdown-item" href="#" data-value="daily">Daily</a></li>
+    <li><a class="dropdown-item" href="#" data-value="weekly">Weekly</a></li>
+    <li><a class="dropdown-item" href="#" data-value="monthly">Monthly</a></li>
+</ul>
+
+    </div>
+
+    <!-- Report Download -->
+    <button class="btn btn-primary btn-hover-2" onclick="downloadReport()">Download Report</button>
+</div>
+
+
+    <!-- Earnings Summary -->
+    <div class="card shadow-sm p-4 mb-5 rounded-4 border-0">
+        <div class="row text-center">
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="text-muted">Total Earnings</h6>
+                <p id="totalEarnings" class="fw-bold fs-5 text-primary">Rs 0</p>
+            </div>
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="text-muted">Admin Commission (3%)</h6>
+                <p id="adminCommission" class="fw-bold fs-5 text-warning">Rs 0</p>
+            </div>
+            <div class="col-md-4">
+                <h6 class="text-muted">Net Earnings</h6>
+                <p id="netEarnings" class="fw-bold fs-5 text-success">Rs 0</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Orders Table -->
+    <div class="card shadow-sm p-4 rounded-4 border-0">
+        <h5 class="mb-4">Order Report</h5>
+        <div class="table-responsive">
+            <table class="table table-hover align-middle rounded-3">
+                <thead class="table-light rounded-3">
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Date</th>
+                        <th>Dish Title</th>
+                        <th>Type</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody id="ordersTable"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+
+
+     <footer class="site-footer style-1 bg-dark" id="footer">
+	<div class="footer-top">
+		<div class="container">
+			<div class="row justify-content-between">
+				
+				<!-- Contact Section -->
+				<div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+					<div class="widget widget_getintuch">
+						<h5 class="footer-title">Contact</h5>
+						<ul>
+							<li>
+								<i class="flaticon-placeholder"></i>
+								<p>Office no. X , Lahore , Pakistan <br>Office no. X , Lahore , Pakistan</p>
+							</li>
+							<li>
+								<i class="flaticon-telephone"></i>
+								<p>0300 XXXXXXX<br>
+								   0300 XXXXXXX</p>
+							</li>
+							<li>
+								<i class="flaticon-email-1"></i>
+								<p>info@example.com<br>
+									info@example.com</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Complaint Form Section -->
+				<div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+					<div class="widget">
+						<h5 class="footer-title">Chef Complaint Form</h5>
+						<form action="submit_complaint.php" method="POST" class="row g-3">
+							<div class="col-md-6">
+								<input type="text" name="chef_name" class="form-control" placeholder="Your Name" required>
+							</div>
+							<div class="col-md-6">
+								<input type="email" name="chef_email" class="form-control" placeholder="Your Email" required>
+							</div>
+							<div class="col-12">
+								<input type="text" name="subject" class="form-control" placeholder="Subject" required>
+							</div>
+							<div class="col-12">
+								<textarea name="complaint" class="form-control" rows="3" placeholder="Write your complaint..." required></textarea>
+							</div>
+							<div class="col-12">
+								<button type="submit" class="btn btn-primary w-100">Submit Complaint</button>
+							</div>
+						</form>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Bottom Part -->
+	<div class="container">
+		<div class="footer-bottom">
+			<div class="row">
+				<div class="col-xl-6 col-md-6 text-md-start">
+					<p>Copyright <span class="current-year">2024</span> All rights reserved.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<img class="bg1 dz-move" src="assets/images/background/pic5.png" alt="/">
+	<img class="bg2 dz-move" src="assets/images/background/pic6.png" alt="/">
+</footer>
+		<!--Footer-->
+	<div class="scroltop-progress scroltop-primary">
+		<svg width="100%" height="100%" viewBox="-1 -1 102 102">
+			<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+		</svg>
+	</div>
+	
+</div>
+
+<script>
+// ========================
+// 1. Commission Rate
+// ========================
+const commissionRate = 0.03;
+
+// ========================
+// 2. Dummy Orders Data
+// ========================
+const ordersData = {
+    all: [
+        { id: "ORD001", date: "14 Aug 2025", dish: "Chicken Biryani", type: "Standard", price: 800 },
+        { id: "ORD002", date: "14 Aug 2025", dish: "Weekly Mess Plan", type: "Mess Plan", price: 1500 },
+        { id: "ORD003", date: "13 Aug 2025", dish: "Custom Pasta (No Cheese)", type: "Custom", price: 1200 },
+        { id: "ORD004", date: "12 Aug 2025", dish: "Beef Karahi", type: "Standard", price: 500 },
+        { id: "ORD005", date: "10 Aug 2025", dish: "Weekly Mess Plan", type: "Mess Plan", price: 2000 },
+        { id: "ORD006", date: "05 Aug 2025", dish: "Custom Burger (Extra Spicy)", type: "Custom", price: 2500 }
+    ],
+    daily: [
+        { id: "ORD001", date: "14 Aug 2025", dish: "Chicken Biryani", type: "Standard", price: 800 },
+        { id: "ORD002", date: "14 Aug 2025", dish: "Weekly Mess Plan", type: "Mess Plan", price: 1500 }
+    ],
+    weekly: [
+        { id: "ORD001", date: "14 Aug 2025", dish: "Chicken Biryani", type: "Standard", price: 800 },
+        { id: "ORD002", date: "14 Aug 2025", dish: "Weekly Mess Plan", type: "Mess Plan", price: 1500 },
+        { id: "ORD003", date: "13 Aug 2025", dish: "Custom Pasta (No Cheese)", type: "Custom", price: 1200 },
+        { id: "ORD004", date: "12 Aug 2025", dish: "Beef Karahi", type: "Standard", price: 500 }
+    ],
+    monthly: [
+        { id: "ORD001", date: "14 Aug 2025", dish: "Chicken Biryani", type: "Standard", price: 800 },
+        { id: "ORD002", date: "14 Aug 2025", dish: "Weekly Mess Plan", type: "Mess Plan", price: 1500 },
+        { id: "ORD003", date: "13 Aug 2025", dish: "Custom Pasta (No Cheese)", type: "Custom", price: 1200 },
+        { id: "ORD004", date: "12 Aug 2025", dish: "Beef Karahi", type: "Standard", price: 500 },
+        { id: "ORD005", date: "10 Aug 2025", dish: "Weekly Mess Plan", type: "Mess Plan", price: 2000 },
+        { id: "ORD006", date: "05 Aug 2025", dish: "Custom Burger (Extra Spicy)", type: "Custom", price: 2500 }
+    ]
+};
+
+// ========================
+// 3. Render Table Function
+// ========================
+function renderTable(period) {
+    const orders = ordersData[period];  // get orders based on filter
+    const tableBody = document.getElementById("ordersTable");
+    tableBody.innerHTML = ""; // clear old rows
+
+    let totalEarnings = 0;
+
+    // loop through each order
+    orders.forEach(order => {
+        totalEarnings += order.price;
+
+        // choose badge color based on type
+        let typeBadge = "";
+        switch(order.type) {
+            case "Standard": typeBadge = '<span class="badge bg-success">Standard</span>'; break;
+            case "Mess Plan": typeBadge = '<span class="badge bg-warning text-dark">Mess Plan</span>'; break;
+            case "Custom": typeBadge = '<span class="badge bg-info text-dark">Custom</span>'; break;
+        }
+
+        // add row into table
+        tableBody.innerHTML += `
+            <tr>
+                <td>${order.id}</td>
+                <td>${order.date}</td>
+                <td>${order.dish}</td>
+                <td>${typeBadge}</td>
+                <td>Rs ${order.price}</td>
+            </tr>
+        `;
+    });
+
+    // calculate commission and net earnings
+    const adminCommission = totalEarnings * commissionRate;
+    const netEarnings = totalEarnings - adminCommission;
+
+    // update summary cards
+    document.getElementById("totalEarnings").innerText = `Rs ${totalEarnings}`;
+    document.getElementById("adminCommission").innerText = `Rs ${adminCommission.toFixed(2)}`;
+    document.getElementById("netEarnings").innerText = `Rs ${netEarnings.toFixed(2)}`;
+}
+
+// ========================
+// 4. Dropdown Click Events
+// ========================
+// loop through all dropdown items (All/Daily/Weekly/Monthly)
+document.querySelectorAll('.dropdown-item').forEach(item => {
+    item.addEventListener('click', function (e) {
+        e.preventDefault(); // stop page reload
+
+        // update button text
+        const filterBtn = document.getElementById("filterDropdown");
+        filterBtn.textContent = this.textContent;
+
+        // highlight selected option
+        document.querySelectorAll('.dropdown-item').forEach(i => i.classList.remove('active'));
+        this.classList.add('active');
+
+        // show data for this filter
+        renderTable(this.dataset.value);
+    });
+});
+
+// ========================
+// 5. Download CSV Report
+// ========================
+function downloadReport() {
+    // get active filter value
+    const activeItem = document.querySelector('.dropdown-item.active') || document.querySelector('[data-value="all"]');
+const selectedPeriod = activeItem.dataset.value;
+
+    const orders = ordersData[selectedPeriod];
+
+    // make CSV header
+    let csv = "Order ID,Date,Dish Title,Type,Price\n";
+
+    // add each order row
+    orders.forEach(order => {
+        csv += `${order.id},${order.date},${order.dish},${order.type},${order.price}\n`;
+    });
+
+    // add totals at bottom
+    let totalEarnings = orders.reduce((sum, o) => sum + o.price, 0);
+    let adminCommission = (totalEarnings * commissionRate).toFixed(2);
+    let netEarnings = (totalEarnings - adminCommission).toFixed(2);
+
+    csv += `\nTotal Earnings,,,\,"${totalEarnings}"`;
+    csv += `\nAdmin Commission (3%),,,,"${adminCommission}"`;
+    csv += `\nNet Earnings,,,\,"${netEarnings}"`;
+
+    // download as CSV file
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = `earnings_report_${selectedPeriod}.csv`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+}
+
+renderTable("all");  // load "All" orders first
+
+</script>
+
+// ========================
+// 6
+
+    <!-- Scripts -->
+
+	<!-- JAVASCRIPT FILES ========================================= -->
+	<script src="assets/js/jquery.min.js"></script> 
+	<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> 
+	<script src="assets/js/dz.ajax.js"></script> 
+	<script src="assets/js/custom.js"></script>
+	<script src="assets/js/dznav-init.js"></script> 
+</body>
+
+
+
+</html>

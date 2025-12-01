@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Title -->
+	<title>Ghar Ka Kahna</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="robots" content="">
+	
+
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicon icon -->
+	<link rel="icon" type="image/png" href="#">
+
+	<!-- Stylesheet -->
+	<link href="assets2/vendor/animate/animatecleaned.css" rel="stylesheet">
+	<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"> <!--this is imp for coursel effect-->
+	<link rel="stylesheet" href="assets/vendor/xmenu/css/xmenu.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Lobster&amp;family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&amp;family=Poppins:ital,wght@0,100;0,200;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+		rel="stylesheet">
+<style>
+  /* Professional Clean Table */
+.table-clean {
+  border-collapse: separate;
+  border-spacing: 0 6px; /* soft spacing between rows */
+  width: 100%;
+  font-size: 15px;
+}
+
+.table-clean thead th {
+  background: #f8f9fa;
+  font-weight: 600;
+  padding: 12px 15px;
+  border-bottom: 2px solid #e9ecef;
+  text-align: center;
+}
+
+.table-clean tbody tr {
+  background: #fff;
+  transition: 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.table-clean tbody tr:hover {
+  background: #fdfdfd;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+}
+
+.table-clean td {
+  padding: 12px 15px;
+  text-align: center;
+  border-top: 1px solid #f1f1f1;
+}
+
+/* Soft badge styles */
+.badge-status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.badge-pending {
+  background: #fff8e6;
+  color: #ebafdc;
+  border: 1px solid #ffe58f;
+}
+
+.badge-done {
+  background: #e9f7ef;
+  color: #1e7e34;
+  border: 1px solid #c3e6cb;
+}
+
+/* Modern Save button */
+.btn-save {
+  background: #278533;
+  border: none;
+  color: #fff;
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+.btn-save:hover {
+  background: #21e117;
+}
+</style>
+</head>
+
+<body id="bg">
+	<div id="loading-area" class="loading-page-3">
+		<img src="assets/images/loading.gif" alt="">
+	</div>
+	<div class="page-wraper">
+
+		<!-- Header -->
+		<header class="site-header style-1 sticky-header">
+
+			<!-- Main Header -->
+			<div class="main-bar-wraper ">
+				<div class="main-bar clearfix">
+					<div class="container inner-bar clearfix">
+
+						<!-- Website Logo -->
+						<div class="logo-header mostion">
+							<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+						</div>
+
+						<!-- Nav Toggle Button -->
+						<button class="xmenu-toggler navicon" type="button" data-target="#xMenuNav">
+							<span></span>
+							<span></span>
+							<span></span>
+						</button>
+
+						<!-- Main Nav -->
+						<div class="menu-close fade-overlay"></div>
+						<div class="header-nav xmenu xmenu-end mo-left" id="xMenuNav">
+							<div class="logo-header">
+								<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+							</div>
+							<ul class="nav navbar-nav">
+								<li>
+									<a href="chef_addmenu.html">
+										<span>Add menu</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_ordermanage.html">
+										<span>Manage Orders</span>
+									</a>
+								</li>
+								<li> <!--class="sub-menu-down"-->
+									<a href="chef_rating&feedback.html">
+										<span>Rating</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_earning_report.html">
+										<span>Earning</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_myprofile.html">
+										<span>Profile</span>
+									</a>
+								</li>
+								<li><a href="customer_contactus.html">Contact Us</a></li>
+							</ul>
+                            
+							<div class="dz-social-icon">
+								<ul>
+									<li><a class="fab fa-facebook-f" target="_blank"
+											href="https://www.facebook.com"></a></li>
+									<li><a class="fa-brands fa-x-twitter" target="_blank"
+											href="https://twitter.com"></a></li>
+									<li><a class="fab fa-linkedin-in" target="_blank"
+											href="https://www.linkedin.com"></a></li>
+									<li><a class="fab fa-instagram" target="_blank"
+											href="https://www.instagram.com"></a></li>
+								</ul>
+							</div>
+						</div>
+
+					<!-- EXTRA NAV -->
+						<div class="extra-nav">
+							<div class="extra-cell">
+							<ul>
+                              <li> 
+	                             <button type="button" class="btn btn-white btn-square btn-shadow cart-btn"> <i class="fas fa-right-from-bracket"></i> </button> </li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Main Header End -->
+		</header>
+
+    <!-- Page Content -->
+    <div class="page-content bg-white">
+
+        <!-- Banner -->
+        <div class="dz-bnr-inr style-1 text-center bg-parallax" 
+             style="background-image:url('assets/images/banner/bnr1.jpg'); background-size:cover; background-position:center;">
+            <div class="container">
+                <div class="dz-bnr-inr-entry">
+                    <h1 class="text-white">Manage Orders</h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+<section class="content-inner">
+  <div class="container">
+    <div class="accordion" id="menuAccordion">
+
+    <!-- Standard Food -->
+<div class="accordion-item">
+  <h2 class="accordion-header" id="headingOne">
+    <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+       Standard Orders
+    </button>
+  </h2>
+  <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+    <div class="accordion-body">
+<div class="table-responsive">
+      <table class="table-clean" id="standardTable">
+ <thead class="table-light">
+          <tr>
+            <th>Order No.</th>
+            <th>Dish Title</th>
+             <th>Qty</th>
+            <th>Price</th>
+            <th>Customer</th>
+            <th>Status</th>
+            <th>Update</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#101</td>
+            <td>Chicken Biryani</td>
+            <td>1</td>
+            <td>PKR 350</td>
+            <td>Ali Khan</td>
+            <td><span class="badge bg-warning text-dark">Pending</span></td>
+            <td>
+              <select class="form-select form-select-sm">
+                <option value="Pending" selected>Pending</option>
+                <option value="Done">Done</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>#102</td>
+            <td>Beef Karahi</td>
+            <td>4</td>
+            <td>PKR 450</td>
+            <td>Ahmed Raza</td>
+            <td><span class="badge bg-success">Done</span></td>
+            <td>
+              <select class="form-select form-select-sm">
+                <option value="Pending">Pending</option>
+                <option value="Done" selected>Done</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+      <div class="text-end mt-3">
+        <button type="button" class="btn btn-primary btn-hover-2 " onclick="updateTable('standardTable')"> Save Updates</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Custom Orders -->
+<div class="accordion-item">
+  <h2 class="accordion-header" id="headingTwo">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+       Custom Orders
+    </button>
+  </h2>
+  <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo">
+    <div class="accordion-body">
+
+      <div class="table-responsive">
+      <table class="table-clean" id="customTable">
+        <thead class="table-light">
+          <tr>
+            <th>Order No.</th>
+            <th>Dish Title</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Customer</th>
+            <th>Customer Description</th>
+            <th>Status</th>
+            <th>Update</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#201</td>
+            <td>Spicy Zinger Burger</td>
+            <td>2</td>
+            <td>PKR 400</td>
+            <td>Sara Malik</td>
+            <td>No mayo, extra cheese</td>
+            <td><span class="badge bg-warning text-dark">Pending</span></td>
+            <td>
+              <select class="form-select form-select-sm">
+                <option value="Pending" selected>Pending</option>
+                <option value="Done">Done</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="text-end mt-3">
+        <button type="button" class="btn btn-primary btn-hover-2 " onclick="updateTable('standardTable')"> Save Updates</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Mess Plan Orders -->
+<div class="accordion-item">
+  <h2 class="accordion-header" id="headingThree">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+       Mess Plan Orders
+    </button>
+  </h2>
+  <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree">
+    <div class="accordion-body">
+
+      <!-- Example Mess Plan for Customer 1 -->
+      <h5 class="mb-3">Customer: Ali Khan</h5>
+      <div class="table-responsive mb-4">
+        <table class="table-clean mess-plan" id="messAli">
+          <thead class="table-light">
+            <tr>
+              <th>Day</th>
+              <th>Breakfast</th>
+              <th>Lunch</th>
+              <th>Dinner</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td><input type="checkbox"> Paratha (PKR 100)</td>
+              <td><input type="checkbox"> Chicken Biryani (PKR 350)</td>
+              <td><input type="checkbox"> Nihari (PKR 300)</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td><input type="checkbox"> Bread Omelette (PKR 120)</td>
+              <td><input type="checkbox"> Beef Karahi (PKR 400)</td>
+              <td><input type="checkbox"> Qorma (PKR 320)</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td><input type="checkbox"> Chana Puri (PKR 80)</td>
+              <td><input type="checkbox"> Chicken Karahi (PKR 350)</td>
+              <td><input type="checkbox"> Pulao (PKR 300)</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td><input type="checkbox"> Halwa Puri (PKR 90)</td>
+              <td><input type="checkbox"> Chicken Biryani (PKR 350)</td>
+              <td><input type="checkbox"> Kofta (PKR 280)</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td><input type="checkbox"> Toast + Tea (PKR 70)</td>
+              <td><input type="checkbox"> Mutton Karahi (PKR 500)</td>
+              <td><input type="checkbox"> Chicken Handi (PKR 400)</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td><input type="checkbox"> Bread Butter (PKR 60)</td>
+              <td><input type="checkbox"> Beef Biryani (PKR 400)</td>
+              <td><input type="checkbox"> Nihari (PKR 300)</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td><input type="checkbox"> Halwa Puri (PKR 90)</td>
+              <td><input type="checkbox"> Chicken Pulao (PKR 350)</td>
+              <td><input type="checkbox"> Qeema (PKR 280)</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="fw-bold">
+              <td colspan="3" class="text-end">Total:</td>
+              <td id="totalAli">PKR 0</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!-- You can duplicate the above table for each new customer -->
+
+      <div class="text-end mt-3">
+        <button type="button" class="btn btn-primary btn-hover-2 " onclick="updateTable('standardTable')"> Save Updates</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+  </div>
+</section>
+    </div>
+
+   <footer class="site-footer style-1 bg-dark" id="footer">
+	<div class="footer-top">
+		<div class="container">
+			<div class="row justify-content-between">
+				
+				<!-- Contact Section -->
+				<div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+					<div class="widget widget_getintuch">
+						<h5 class="footer-title">Contact</h5>
+						<ul>
+							<li>
+								<i class="flaticon-placeholder"></i>
+								<p>Office no. X , Lahore , Pakistan <br>Office no. X , Lahore , Pakistan</p>
+							</li>
+							<li>
+								<i class="flaticon-telephone"></i>
+								<p>0300 XXXXXXX<br>
+								   0300 XXXXXXX</p>
+							</li>
+							<li>
+								<i class="flaticon-email-1"></i>
+								<p>info@example.com<br>
+									info@example.com</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Complaint Form Section -->
+				<div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+					<div class="widget">
+						<h5 class="footer-title">Chef Complaint Form</h5>
+						<form action="submit_complaint.php" method="POST" class="row g-3">
+							<div class="col-md-6">
+								<input type="text" name="chef_name" class="form-control" placeholder="Your Name" required>
+							</div>
+							<div class="col-md-6">
+								<input type="email" name="chef_email" class="form-control" placeholder="Your Email" required>
+							</div>
+							<div class="col-12">
+								<input type="text" name="subject" class="form-control" placeholder="Subject" required>
+							</div>
+							<div class="col-12">
+								<textarea name="complaint" class="form-control" rows="3" placeholder="Write your complaint..." required></textarea>
+							</div>
+							<div class="col-12">
+								<button type="submit" class="btn btn-primary w-100">Submit Complaint</button>
+							</div>
+						</form>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Bottom Part -->
+	<div class="container">
+		<div class="footer-bottom">
+			<div class="row">
+				<div class="col-xl-6 col-md-6 text-md-start">
+					<p>Copyright <span class="current-year">2024</span> All rights reserved.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<img class="bg1 dz-move" src="assets/images/background/pic5.png" alt="/">
+	<img class="bg2 dz-move" src="assets/images/background/pic6.png" alt="/">
+</footer>
+		<!--Footer-->
+	<div class="scroltop-progress scroltop-primary">
+		<svg width="100%" height="100%" viewBox="-1 -1 102 102">
+			<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+		</svg>
+	</div>
+</div>
+<script>
+function updateTable(tableId) {
+  const table = document.getElementById(tableId);
+  const rows = table.querySelectorAll("tbody tr");
+
+  rows.forEach(row => {
+    const select = row.querySelector("select");
+    if (select) {
+      const statusCell = row.querySelector("td:nth-last-child(2)");
+      const newValue = select.value;
+
+      if (newValue === "Pending") {
+        statusCell.innerHTML = '<span class="badge bg-warning text-dark">Pending</span>';
+      } else {
+        statusCell.innerHTML = '<span class="badge bg-success">Done</span>';
+      }
+    }
+  });
+
+  // Optional Toast
+  const toast = document.createElement("div");
+  toast.innerHTML = "✅ Updates Saved";
+  toast.className = "position-fixed bottom-0 end-0 mb-3 me-3 bg-dark text-white px-3 py-2 rounded shadow";
+  document.body.appendChild(toast);
+  setTimeout(() => toast.remove(), 2000);
+}
+</script>
+
+<script>
+// Function to calculate total for a mess plan
+function calculateMessTotal(tableId, totalId) {
+  const table = document.getElementById(tableId);
+  const checkboxes = table.querySelectorAll("input[type='checkbox']");
+  let total = 0;
+
+  checkboxes.forEach(cb => {
+    if (cb.checked) {
+      // Extract price from cell text → e.g. "Paratha (PKR 100)"
+      const text = cb.parentElement.textContent;
+      const priceMatch = text.match(/PKR\s*(\d+)/);
+      if (priceMatch) total += parseInt(priceMatch[1]);
+    }
+  });
+
+  document.getElementById(totalId).innerText = "PKR " + total;
+
+  // Optional Toast
+  const toast = document.createElement("div");
+  toast.innerHTML = "✅ Mess Plan Saved. Total: PKR " + total;
+  toast.className = "position-fixed bottom-0 end-0 mb-3 me-3 bg-dark text-white px-3 py-2 rounded shadow";
+  document.body.appendChild(toast);
+  setTimeout(() => toast.remove(), 2000);
+}
+</script>
+
+    <!-- Scripts -->
+
+	<!-- JAVASCRIPT FILES ========================================= -->
+	<script src="assets/js/jquery.min.js"></script> 
+    <!-- JQUERY.MIN JS -> full source of jQuery v3.7.1 (minified version). -->
+
+	<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> 
+	<!-- BOOTSTRAP.MIN JS -> for account login slider -->
+	<!-- WAYPOINTS JS -->
+
+	<script src="assets/vendor/swiper/swiper-bundle.min.js"></script> 
+	<!-- SWIPER -->
+
+	<!-- WNUMB -->
+     <script src="assets/vendor/counter/counterup.min.js"></script><!-- COUNTERUP JS -->
+
+	<script src="assets/js/dz.carousel.min.js"></script> 
+	<!-- OWL-CAROUSEL -->
+
+	<script src="assets/js/dz.ajax.js"></script> 
+	<!-- AJAX imp for arrow animation-->
+
+	<!-- <script src="assets/js/custom.min.js"></script>  -->
+	<script src="assets/js/custom.js"></script>
+	<script src="assets/js/dznav-init.js"></script> 
+	<!-- imp for icon-->
+	<!-- DZNAV INIT -->
+</body>
+
+
+
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Title -->
+	<title>Ghar ka kahna</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="robots" content="">
+	
+
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicon icon -->
+	<link rel="icon" type="image/png" href="#">
+
+	<!-- Stylesheet -->
+	<link href="assets2/vendor/animate/animatecleaned.css" rel="stylesheet">
+	<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"> <!--this is imp for coursel effect-->
+	<link rel="stylesheet" href="assets/vendor/xmenu/css/xmenu.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Lobster&amp;family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&amp;family=Poppins:ital,wght@0,100;0,200;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+		rel="stylesheet">
+	 <style>
+    .accordion-button {
+      background-color: #f8f9fa !important; /* very light grey header */
+      font-weight: 500;
+    }
+    table {
+      background-color: #fff;
+    }
+    th {
+      background-color: #f8f9fa !important; 
+    }
+    .action-btn {
+      margin: 0 2px;
+    }
+  </style>
+
+</head>
+
+<body id="bg">
+	<div id="loading-area" class="loading-page-3">
+		<img src="assets/images/loading.gif" alt="">
+	</div>
+	<div class="page-wraper">
+
+		<!-- Header -->
+		<header class="site-header style-1 sticky-header">
+
+			<!-- Main Header -->
+			<div class="main-bar-wraper ">
+				<div class="main-bar clearfix">
+					<div class="container inner-bar clearfix">
+
+						<!-- Website Logo -->
+						<div class="logo-header mostion">
+							<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+						</div>
+
+						<!-- Nav Toggle Button -->
+						<button class="xmenu-toggler navicon" type="button" data-target="#xMenuNav">
+							<span></span>
+							<span></span>
+							<span></span>
+						</button>
+
+						<!-- Main Nav -->
+						<div class="menu-close fade-overlay"></div>
+						<div class="header-nav xmenu xmenu-end mo-left" id="xMenuNav">
+							<div class="logo-header">
+								<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+							</div>
+							<ul class="nav navbar-nav">
+								<li>
+									<a href="admin_dash.html">
+										<span>Dashboard</span>
+									</a>
+								</li>
+								<li>
+									<a href="admin_promotion.html">
+										<span>Promotion</span>
+									</a>
+								</li>
+								<li> <!--class="sub-menu-down"-->
+									<a href="admin_monitor.html">
+										<span>Monitoring</span>
+									</a>
+								</li>
+								<li>
+									<a href="admin_approval.html">
+										<span>Approval</span>
+									</a>
+								</li>
+								<li><a href="customer_contactus.html">Contact Us</a></li>
+							</ul>
+                            
+							<div class="dz-social-icon">
+								<ul>
+									<li><a class="fab fa-facebook-f" target="_blank"
+											href="https://www.facebook.com"></a></li>
+									<li><a class="fa-brands fa-x-twitter" target="_blank"
+											href="https://twitter.com"></a></li>
+									<li><a class="fab fa-linkedin-in" target="_blank"
+											href="https://www.linkedin.com"></a></li>
+									<li><a class="fab fa-instagram" target="_blank"
+											href="https://www.instagram.com"></a></li>
+								</ul>
+							</div>
+						</div>
+
+					<!-- EXTRA NAV -->
+						<div class="extra-nav">
+							<div class="extra-cell">
+							<ul>
+                              <li> 
+	                             <button type="button" class="btn btn-white btn-square btn-shadow cart-btn"> <i class="fas fa-right-from-bracket"></i> </button> </li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+<div class="container py-4">
+
+  <!-- Stats Row -->
+  <div class="row text-center mb-4">
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="text-muted">Total Chefs</h6>
+          <h4 class="fw-bold">2</h4>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="text-muted">Total Customers</h6>
+          <h4 class="fw-bold">2</h4>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm border-0">
+        <div class="card-body">
+          <h6 class="text-muted">Pending Cases</h6>
+          <h4 class="fw-bold">2</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accordion -->
+  <div class="accordion" id="adminAccordion">
+
+    <!-- Registered Chefs -->
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingChefs">
+  <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+          data-bs-target="#chefs" aria-expanded="true" aria-controls="chefs">
+    Registered Chefs
+  </button>
+</h2>
+      <div  id="chefs" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+        <div class="accordion-body">
+          <table class="table table-bordered table-hover text-center align-middle">
+            <thead>
+              <tr>
+                <th>Chef ID</th>
+                <th>First Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CH001</td>
+                <td><a href="profile.html?id=CH001" class="text-decoration-none">Ali</a></td>
+                <td>ali@example.com</td>
+                <td>0312-1234567</td>
+                <td><button class="btn btn-sm btn-danger action-btn">Drop</button></td>
+              </tr>
+              <tr>
+                <td>CH002</td>
+                <td><a href="profile.html?id=CH002" class="text-decoration-none">Sara</a></td>
+                <td>sara@example.com</td>
+                <td>0313-7654321</td>
+                <td><button class="btn btn-sm btn-danger action-btn">Drop</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Registered Customers -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#customers">
+          Registered Customers
+        </button>
+      </h2>
+      <div id="customers" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          <table class="table table-bordered table-hover text-center align-middle">
+            <thead>
+              <tr>
+                <th>Customer ID</th>
+                <th>First Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CU001</td>
+                <td>Ahmed</td>
+                <td>ahmed@example.com</td>
+                <td>0321-1122334</td>
+                <td><button class="btn btn-sm btn-danger action-btn">Drop</button></td>
+              </tr>
+              <tr>
+                <td>CU002</td>
+                <td>Ayesha</td>
+                <td>ayesha@example.com</td>
+                <td>0345-2233445</td>
+                <td><button class="btn btn-sm btn-danger action-btn">Drop</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pending Cases -->
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#pending">
+          Pending Cases
+        </button>
+      </h2>
+      <div id="pending" class="accordion-collapse collapse">
+        <div class="accordion-body">
+          <table class="table table-bordered table-hover text-center align-middle">
+            <thead>
+              <tr>
+                <th>Case ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+  <td>P001</td>
+  <td><a href="profile.html?id=P001" class="text-decoration-none">Bilal</a></td>
+  <td>bilal@example.com</td>
+  <td>Chef</td>
+  <td>
+    <button class="btn btn-sm btn-success action-btn">Approve</button>
+    <button class="btn btn-sm btn-warning action-btn">Reject</button>
+  </td>
+</tr>
+
+<tr>
+  <td>P002</td>
+  <td><a href="profile.html?id=P002" class="text-decoration-none">Mariam</a></td>
+  <td>mariam@example.com</td>
+  <td>Customer</td>
+  <td>
+    <button class="btn btn-sm btn-success action-btn">Approve</button>
+    <button class="btn btn-sm btn-warning action-btn">Reject</button>
+  </td>
+</tr>
+
+           
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+		<!--Footer-->
+	<div class="scroltop-progress scroltop-primary">
+		<svg width="100%" height="100%" viewBox="-1 -1 102 102">
+			<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+		</svg>
+	</div>
+	<footer class="site-footer style-1 bg-dark" id="footer">
+	<div class="footer-top">
+		<div class="container">
+			<div class="row justify-content-between">
+				
+				<!-- Contact Section -->
+				<div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+					<div class="widget widget_getintuch">
+						<h5 class="footer-title">Contact</h5>
+						<ul>
+							<li>
+								<i class="flaticon-placeholder"></i>
+								<p>Office no. X , Lahore , Pakistan <br>Office no. X , Lahore , Pakistan</p>
+							</li>
+							<li>
+								<i class="flaticon-telephone"></i>
+								<p>0300 XXXXXXX<br>
+								   0300 XXXXXXX</p>
+							</li>
+							<li>
+								<i class="flaticon-email-1"></i>
+								<p>info@example.com<br>
+									info@example.com</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Complaint Form Section -->
+				<div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+					<div class="widget">
+						<h5 class="footer-title">Chef Complaint Form</h5>
+						<form action="submit_complaint.php" method="POST" class="row g-3">
+							<div class="col-md-6">
+								<input type="text" name="chef_name" class="form-control" placeholder="Your Name" required>
+							</div>
+							<div class="col-md-6">
+								<input type="email" name="chef_email" class="form-control" placeholder="Your Email" required>
+							</div>
+							<div class="col-12">
+								<input type="text" name="subject" class="form-control" placeholder="Subject" required>
+							</div>
+							<div class="col-12">
+								<textarea name="complaint" class="form-control" rows="3" placeholder="Write your complaint..." required></textarea>
+							</div>
+							<div class="col-12">
+								<button type="submit" class="btn btn-primary w-100">Submit Complaint</button>
+							</div>
+						</form>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Bottom Part -->
+	<div class="container">
+		<div class="footer-bottom">
+			<div class="row">
+				<div class="col-xl-6 col-md-6 text-md-start">
+					<p>Copyright <span class="current-year">2024</span> All rights reserved.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<img class="bg1 dz-move" src="assets/images/background/pic5.png" alt="/">
+	<img class="bg2 dz-move" src="assets/images/background/pic6.png" alt="/">
+</footer>
+		<!--Footer-->
+	<div class="scroltop-progress scroltop-primary">
+		<svg width="100%" height="100%" viewBox="-1 -1 102 102">
+			<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+		</svg>
+	</div>
+</div>
+
+
+
+
+
+	<!-- JAVASCRIPT FILES ========================================= -->
+	<script src="assets/js/jquery.min.js"></script> 
+	<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> 
+	<script src="assets/js/dz.ajax.js"></script> 
+	<script src="assets/js/custom.js"></script>
+	<script src="assets/js/dznav-init.js"></script> 
+
+</body>
+
+<!-- Mirrored from swigo.dexignzone.com/xhtml/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 31 Jul 2025 08:41:40 GMT -->
+
+</html>

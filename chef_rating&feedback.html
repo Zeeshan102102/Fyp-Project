@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Title -->
+	<title>Ghar Ka Khana</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicon icon -->
+	<link rel="icon" type="image/png" href="#">
+
+	<!-- Stylesheet -->
+	<link href="assets/vendor/animate/animatecleaned.css" rel="stylesheet">
+	<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet"> <!--this is imp for coursel effect-->
+
+	<link rel="stylesheet" href="assets/vendor/xmenu/css/xmenu.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+
+	<!-- Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Lobster&amp;family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&amp;family=Poppins:ital,wght@0,100;0,200;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+		rel="stylesheet">
+	<style>
+    body { background-color: #f5f6fa; }
+    .star {
+        color: gold;
+        font-size: 1.2rem;
+    }
+    .feedback-card {
+        background: white;
+        padding: 12px;
+        border-radius: 8px;
+        margin-bottom: 8px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        font-size: 0.95rem;
+    }
+    .dish-title {
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+    .feedback-date {
+        font-size: 0.85rem;
+        color: gray;
+        float: right;
+    }
+    .dish-type {
+        display: inline-block;
+        background: #1a8929;
+        color: white;
+        padding: 2px 8px;
+        font-size: 0.8rem;
+        border-radius: 5px;
+        margin-left: 10px;
+    }
+</style>
+</head>
+
+<body id="bg">
+	<div id="loading-area" class="loading-page-3">
+		<img src="assets/images/loading.gif" alt="">
+	</div>
+	<div class="page-wraper">
+
+		<!-- Header -->
+		<header class="site-header style-1 sticky-header">
+
+			<!-- Main Header -->
+			<div class="main-bar-wraper ">
+				<div class="main-bar clearfix">
+					<div class="container inner-bar clearfix">
+
+						<!-- Website Logo -->
+						<div class="logo-header mostion">
+							<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+						</div>
+
+						<!-- Nav Toggle Button -->
+						<button class="xmenu-toggler navicon" type="button" data-target="#xMenuNav">
+							<span></span>
+							<span></span>
+							<span></span>
+						</button>
+
+						<!-- Main Nav -->
+						<div class="menu-close fade-overlay"></div>
+						<div class="header-nav xmenu xmenu-end mo-left" id="xMenuNav">
+							<div class="logo-header">
+								<a href="#" class="anim-logo"><img src="assets/images/logo.png" alt="/"></a>
+							</div>
+							<ul class="nav navbar-nav">
+								<li>
+									<a href="chef_addmenu.html">
+										<span>Add menu</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_ordermanage.html">
+										<span>Manage Orders</span>
+									</a>
+								</li>
+								<li> <!--class="sub-menu-down"-->
+									<a href="chef_rating&feedback.html">
+										<span>Rating</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_earning_report.html">
+										<span>Earning</span>
+									</a>
+								</li>
+								<li>
+									<a href="chef_myprofile.html">
+										<span>Profile</span>
+									</a>
+								</li>
+								<li><a href="customer_contactus.html">Contact Us</a></li>
+							</ul>
+                            
+							<div class="dz-social-icon">
+								<ul>
+									<li><a class="fab fa-facebook-f" target="_blank"
+											href="https://www.facebook.com"></a></li>
+									<li><a class="fa-brands fa-x-twitter" target="_blank"
+											href="https://twitter.com"></a></li>
+									<li><a class="fab fa-linkedin-in" target="_blank"
+											href="https://www.linkedin.com"></a></li>
+									<li><a class="fab fa-instagram" target="_blank"
+											href="https://www.instagram.com"></a></li>
+								</ul>
+							</div>
+						</div>
+
+					<!-- EXTRA NAV -->
+						<div class="extra-nav">
+							<div class="extra-cell">
+							<ul>
+                              <li> 
+	                             <button type="button" class="btn btn-white btn-square btn-shadow cart-btn"> <i class="fas fa-right-from-bracket"></i> </button> </li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Main Header End -->
+		</header>
+
+    <!-- Page Content -->
+    <div class="page-content bg-white">
+
+        <!-- Banner -->
+        <div class="dz-bnr-inr style-1 text-center bg-parallax" 
+             style="background-image:url('assets/images/banner/bnr1.jpg'); background-size:cover; background-position:center;">
+            <div class="container">
+                <div class="dz-bnr-inr-entry">
+                    <h1 class="text-white">Dish Ratings & Customer Feedback</h1>
+                </div>
+            </div>
+        </div>
+
+       <div class="container my-5">
+        <div id="dishRatings"></div>
+        </div>
+
+
+
+
+
+   <footer class="site-footer style-1 bg-dark" id="footer">
+	<div class="footer-top">
+		<div class="container">
+			<div class="row justify-content-between">
+				
+				<!-- Contact Section -->
+				<div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+					<div class="widget widget_getintuch">
+						<h5 class="footer-title">Contact</h5>
+						<ul>
+							<li>
+								<i class="flaticon-placeholder"></i>
+								<p>Office no. X , Lahore , Pakistan <br>Office no. X , Lahore , Pakistan</p>
+							</li>
+							<li>
+								<i class="flaticon-telephone"></i>
+								<p>0300 XXXXXXX<br>
+								   0300 XXXXXXX</p>
+							</li>
+							<li>
+								<i class="flaticon-email-1"></i>
+								<p>info@example.com<br>
+									info@example.com</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Complaint Form Section -->
+				<div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+					<div class="widget">
+						<h5 class="footer-title">Chef Complaint Form</h5>
+						<form action="submit_complaint.php" method="POST" class="row g-3">
+							<div class="col-md-6">
+								<input type="text" name="chef_name" class="form-control" placeholder="Your Name" required>
+							</div>
+							<div class="col-md-6">
+								<input type="email" name="chef_email" class="form-control" placeholder="Your Email" required>
+							</div>
+							<div class="col-12">
+								<input type="text" name="subject" class="form-control" placeholder="Subject" required>
+							</div>
+							<div class="col-12">
+								<textarea name="complaint" class="form-control" rows="3" placeholder="Write your complaint..." required></textarea>
+							</div>
+							<div class="col-12">
+								<button type="submit" class="btn btn-primary w-100">Submit Complaint</button>
+							</div>
+						</form>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer Bottom Part -->
+	<div class="container">
+		<div class="footer-bottom">
+			<div class="row">
+				<div class="col-xl-6 col-md-6 text-md-start">
+					<p>Copyright <span class="current-year">2024</span> All rights reserved.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<img class="bg1 dz-move" src="assets/images/background/pic5.png" alt="/">
+	<img class="bg2 dz-move" src="assets/images/background/pic6.png" alt="/">
+</footer>
+		<!--Footer-->
+	<div class="scroltop-progress scroltop-primary">
+		<svg width="100%" height="100%" viewBox="-1 -1 102 102">
+			<path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+		</svg>
+	</div>
+	
+</div>
+
+<script>
+// Dummy data with dish type and dates
+const dishesData = [
+    {
+        name: "Chicken Biryani",
+        type: "Standard",
+        rating: 4.5,
+        reviewsCount: 3,
+        feedback: [
+            { customer: "Ali", comment: "Delicious and perfectly spiced!", date: "14 Aug 2025" },
+            { customer: "Sara", comment: "Tastes great, but a little oily.", date: "13 Aug 2025" },
+            { customer: "Ahmed", comment: "Loved the aroma and freshness.", date: "12 Aug 2025" }
+        ]
+    },
+    {
+        name: "Custom Pasta (No Cheese)",
+        type: "Custom",
+        rating: 4.0,
+        reviewsCount: 2,
+        feedback: [
+            { customer: "Hina", comment: "Very tasty and well-cooked pasta.", date: "14 Aug 2025" },
+            { customer: "Bilal", comment: "Good but could use more seasoning.", date: "12 Aug 2025" }
+        ]
+    },
+    {
+        name: "Weekly Mess Plan",
+        type: "Mess Plan",
+        rating: 4.8,
+        reviewsCount: 4,
+        feedback: [
+            { customer: "Nimra", comment: "Perfect for my weekly meals.", date: "14 Aug 2025" },
+            { customer: "Kashif", comment: "Great value and tasty food.", date: "13 Aug 2025" },
+            { customer: "Zara", comment: "Healthy and fresh every day!", date: "12 Aug 2025" },
+            { customer: "Tariq", comment: "Really convenient and delicious.", date: "11 Aug 2025" }
+        ]
+    },
+    {
+        name: "Grilled Fish with Lemon Butter",
+        type: "Standard",
+        rating: 4.3,
+        reviewsCount: 2,
+        feedback: [
+            { customer: "Ayesha", comment: "Perfectly grilled, soft and juicy!", date: "14 Aug 2025" },
+            { customer: "Usman", comment: "Nice flavor but portion was small.", date: "13 Aug 2025" }
+        ]
+    },
+    {
+        name: "Beef Seekh Kebabs",
+        type: "Standard",
+        rating: 4.7,
+        reviewsCount: 3,
+        feedback: [
+            { customer: "Farhan", comment: "Tender and packed with flavor.", date: "14 Aug 2025" },
+            { customer: "Mehwish", comment: "Best kebabs I’ve had in months!", date: "12 Aug 2025" },
+            { customer: "Imran", comment: "Great with naan and chutney!", date: "11 Aug 2025" }
+        ]
+    }
+];
+
+// Function to display stars
+function getStars(rating) {
+    let starsHTML = "";
+    for (let i = 1; i <= 5; i++) {
+        if (i <= Math.floor(rating)) {
+            starsHTML += `<span class="star">&#9733;</span>`;
+        } else if (i - rating < 1) {
+            starsHTML += `<span class="star">&#9733;</span>`; 
+        } else {
+            starsHTML += `<span class="star" style="color: #ccc">&#9733;</span>`;
+        }
+    }
+    return starsHTML;
+}
+
+// Render the dish ratings and feedback
+function renderDishRatings() {
+    const container = document.getElementById("dishRatings");
+    container.innerHTML = "";
+
+    dishesData.forEach(dish => {
+        let feedbackHTML = "";
+        dish.feedback.forEach(fb => {
+            feedbackHTML += `
+                <div class="feedback-card">
+                    <strong>${fb.customer}:</strong> ${fb.comment}
+                    <span class="feedback-date">${fb.date}</span>
+                </div>
+            `;
+        });
+
+        container.innerHTML += `
+            <div class="card p-3 mb-4">
+                <div class="dish-title">
+                    ${dish.name} 
+                    <span class="dish-type">${dish.type}</span>
+                </div>
+                <div>${getStars(dish.rating)} 
+                    <span class="text-muted">(${dish.rating} / 5, ${dish.reviewsCount} reviews)</span>
+                </div>
+                <hr>
+                <h6>Customer Feedback:</h6>
+                ${feedbackHTML}
+            </div>
+        `;
+    });
+}
+
+renderDishRatings();
+</script>
+    <!-- Scripts -->
+
+	<!-- JAVASCRIPT FILES ========================================= -->
+	<script src="assets/js/jquery.min.js"></script> 
+	<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> 
+	<script src="assets/js/dz.ajax.js"></script> 
+	<script src="assets/js/custom.js"></script>
+	<script src="assets/js/dznav-init.js"></script> 
+</body>
+
+
+
+</html>
